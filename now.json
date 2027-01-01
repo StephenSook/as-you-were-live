@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at_utc": "2027-01-01T11:55:34Z",
+ "at_utc": "2027-01-01T12:00:36Z",
  "state": "live",
  "stopped": null,
  "lost": 0,
- "playing": null,
+ "playing": "2027-01-01T12:00:00Z",
  "judging": null,
  "rounds": []
 }
