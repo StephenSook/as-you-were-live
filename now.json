@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "at_utc": "2027-01-01T06:18:02Z",
- "state": "live",
+ "at_utc": "2027-01-01T06:23:04Z",
+ "state": "paused",
  "stopped": null,
  "lost": 0,
  "playing": null,
