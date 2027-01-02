@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at_utc": "2027-01-02T18:01:19Z",
+ "at_utc": "2027-01-02T18:06:22Z",
  "state": "live",
  "stopped": null,
  "lost": 0,
- "playing": "2027-01-02T18:00:00Z",
+ "playing": null,
  "judging": null,
  "rounds": [
   {
@@ -261,6 +261,23 @@
     "raise-first: it went on in a second Linux with 2 of 2 machines"
    ],
    "files": "results/live-1/round-15"
+  },
+  {
+   "slot_utc": "2027-01-02T18:00:00Z",
+   "result": "HELD",
+   "longest_silence_ms": 7990,
+   "connections_open": 3,
+   "connections_total": 3,
+   "confirmed_missing": 0,
+   "console": [
+    "[  914.462684] sysrq: Trigger a crash",
+    "[  914.462702] Kernel panic - not syncing: sysrq triggered crash",
+    "raise-first: all 16 processors of the dead Linux stopped, 6157 ms ago; processor 11 had crashed",
+    "raise-next:   7748 ms machine mch_f18222cdab1655b74395 goes on",
+    "raise-next:   7748 ms machine mch_cfced94b5a1dda8a56dd goes on",
+    "raise-first: it went on in a second Linux with 2 of 2 machines"
+   ],
+   "files": "results/live-1/round-16"
   }
  ]
 }
